@@ -52,5 +52,5 @@ Build: `npm run build` (output in `dist`).
 
 ## Live links
 - Frontend: _add your link here_
-- Backend: _add your link here_
-- Backend repository: _add your link here_
+- Backend: 
+- Backend repository: 
