@@ -1,0 +1,30 @@
+:root { --ink:#1b2430; --muted:#5d6b7a; --line:#d9dee5; --bg:#f5f7fa; --brand:#1f4e8c; --ok:#17794a; --err:#b3261e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; background:#fff; border-bottom:1px solid var(--line); }
+.brand { font-weight:700; color:var(--brand); text-decoration:none; }
+.who { display:flex; gap:10px; align-items:center; }
+.role { background:#e8eef7; color:var(--brand); padding:2px 8px; border-radius:4px; font-size:12px; }
+.container { max-width:760px; margin:24px auto; padding:0 16px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:16px; margin-bottom:14px; }
+.narrow { max-width:380px; margin:40px auto; }
+label { display:block; margin-bottom:12px; font-size:14px; font-weight:600; }
+input, textarea, select { display:block; width:100%; margin-top:4px; padding:8px; font:inherit; border:1px solid var(--line); border-radius:4px; }
+button { padding:8px 14px; font:inherit; border:1px solid var(--brand); background:var(--brand); color:#fff; border-radius:4px; cursor:pointer; }
+button.secondary { background:#fff; color:var(--brand); }
+button.danger { background:#fff; color:var(--err); border-color:var(--err); }
+button.link { background:none; border:none; color:var(--brand); text-decoration:underline; padding:0; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.row.between { justify-content:space-between; align-items:center; margin-top:0; }
+.tabs { margin-bottom:12px; }
+h2, h3 { margin:0 0 10px; }
+.body { white-space:pre-wrap; }
+.muted { color:var(--muted); font-size:14px; }
+.error { color:var(--err); }
+.ok { color:var(--ok); }
+.badge { font-size:12px; padding:2px 8px; border-radius:4px; font-weight:600; }
+.badge.draft { background:#eceff3; color:#44505e; }
+.badge.submitted { background:#fff3d6; color:#7a5200; }
+.badge.published { background:#dcf3e6; color:var(--ok); }
+.badge.rejected { background:#fbe1df; color:var(--err); }
