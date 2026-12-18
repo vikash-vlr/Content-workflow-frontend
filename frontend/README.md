@@ -51,6 +51,6 @@ Build: `npm run build` (output in `dist`).
 - After deploying, set the backend's `CLIENT_URL` to this site's URL.
 
 ## Live links
-- Frontend: _add your link here_
+- Frontend: '<https://content-workflow-frontend.vercel.app>'
 - Backend:'<https://content-workflow-backend-5xso.onrender.com>' 
 - Backend repository:'<https://github.com/vikash-vlr/Content-workflow-backend>' 
